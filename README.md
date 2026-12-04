@@ -1,6 +1,6 @@
 # AI Secure Campus — ISACA 2026
 
-Material de la ponencia **AI Secure Campus**, presentada en la jornada «Prepárate para trabajar en ciberseguridad» de ISACA Valencia, el 4 de diciembre de 2026.
+Material de la ponencia **AI Secure Campus**, preparada para la jornada «Prepárate para trabajar en ciberseguridad» de ISACA Valencia, el 4 de diciembre de 2026.
 
 Proyecto del IES Dr. Lluís Simarro (Xàtiva), Centro de Excelencia en Inteligencia Artificial y Big Data. El proyecto integra observabilidad de red, contexto de infraestructura y telemetría de endpoints mediante API-SOC, API-NET y API-Endpoint para asistir al analista SOC.
 
@@ -24,7 +24,7 @@ Proyecto del IES Dr. Lluís Simarro (Xàtiva), Centro de Excelencia en Inteligen
 
 - Descarga el repositorio mediante **Code → Download ZIP** y extrae los archivos.
 - Abre la presentación HTML en un navegador moderno (Chrome, Edge o Firefox). Utiliza las flechas para navegar por las diapositivas.
-- Abre el simulador HTML directamente en el navegador. También puedes utilizar **Seleccionar HTML de demos** en la presentación y elegir el archivo del simulador descargado. El botón de apertura directa de la presentación apunta a otro nombre de archivo de una versión anterior.
+- Abre el simulador HTML directamente en el navegador. También puedes utilizar **Seleccionar HTML de demos** en la presentación y elegir el archivo del simulador descargado. El botón de apertura directa de la presentación apunta a otro nombre de archivo (simulador v1.3).
 - El simulador incluye las cinco conversaciones. Para recuperar la biblioteca desde el JSON: **Gestionar demostraciones → Sustituir biblioteca → Importar JSON**, selecciona `Demos_ISACA.json` y aplica los cambios. Puedes cargar cada prompt, enviarlo y reproducir la respuesta archivada o visualizar la conversación completa.
 
 No es necesario instalar un servidor, disponer de acceso a la infraestructura ni utilizar credenciales. GitHub almacena los archivos para su descarga; no se ha configurado GitHub Pages.
