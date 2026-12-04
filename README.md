@@ -8,8 +8,8 @@ Proyecto del IES Dr. Lluís Simarro (Xàtiva), Centro de Excelencia en Inteligen
 
 | Archivo | Descripción |
 | --- | --- |
-| [AI_Secure_Campus_ISACA_2026_presentacion_v3(1).html](AI_Secure_Campus_ISACA_2026_presentacion_v3%281%29.html) | Presentación técnica interactiva de 19 diapositivas: arquitectura, Security Onion, APIs, inferencia local, tool calling, apoyo a los niveles N1/N2/N3 y evolución hacia AI Secure Campus 2.0. |
-| [AI_Secure_Campus_SIMULADOR_offline_Full(2).html](AI_Secure_Campus_SIMULADOR_offline_Full%282%29.html) | Simulador offline autocontenido (v1.2) que reproduce las cinco conversaciones archivadas, sus informes, tablas y gráficos SVG. No realiza consultas reales. |
+| [AI_Secure_Campus_ISACA_2026_presentacion_v3(1).html](AI_Secure_Campus_ISACA_2026_presentacion_v3.html) | Presentación técnica interactiva de 19 diapositivas: arquitectura, Security Onion, APIs, inferencia local, tool calling, apoyo a los niveles N1/N2/N3 y evolución hacia AI Secure Campus 2.0. |
+| [AI_Secure_Campus_SIMULADOR_offline_Full(2).html](AI_Secure_Campus_SIMULADOR_offline_Full.html) | Simulador offline autocontenido (v1.2) que reproduce las cinco conversaciones archivadas, sus informes, tablas y gráficos SVG. No realiza consultas reales. |
 | [Demos_ISACA.json](Demos_ISACA.json) | Biblioteca de las cinco demostraciones (15 turnos en total), en formato JSON compatible con la función de importación del simulador. |
 
 ## Demostraciones
